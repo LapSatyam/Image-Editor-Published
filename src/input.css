@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Buttons */
+.btn {
+  @apply rounded-sm px-2 py-1 font-bold
+         cursor-pointer transition-all
+         duration-150 active:scale-95;
+}
+
+.button {
+  @apply self-end bg-red-600 text-zinc-50 p-1 rounded-lg
+         cursor-pointer transition-colors duration-200
+         hover:bg-red-500 active:bg-red-700;
+}
+
+.presetBtn {
+  @apply capitalize border px-1 py-0.5 rounded-md
+         bg-zinc-400/80 text-zinc-900
+         font-mono font-semibold
+         cursor-pointer transition-transform duration-150
+         hover:bg-white hover:text-zinc-950
+         active:scale-95;
+}
+
+/* Lists */
+.li {
+  @apply border border-zinc-400 rounded-md p-1;
+}
+
+/* Filters */
+.filter input {
+  @apply w-70;
+}
+
+.range-red {
+  @apply appearance-none bg-transparent cursor-pointer w-full;
+}
+
+/* Chrome, Edge, Safari Track */
+.range-red::-webkit-slider-runnable-track {
+  @apply h-0.5 rounded-full bg-zinc-100;
+}
+
+/* Chrome, Edge, Safari Thumb */
+.range-red::-webkit-slider-thumb {
+  @apply appearance-none h-4.5 w-4.5 rounded-full
+         bg-red-600 border-2 border-red-300/70;
+
+  margin-top: -8px;
+}
